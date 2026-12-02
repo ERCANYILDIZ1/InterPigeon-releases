@@ -3,6 +3,21 @@
     <channel>
         <title>InterPigeon</title>
         <item>
+            <title>1.0.17</title>
+            <pubDate>Wed, 02 Dec 2026 13:16:32 +0000</pubDate>
+            <sparkle:version>1.0.17</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>InterPigeon 1.0.17</h2>
+<ul>
+<li><b>Intercom's own sounds are muted</b> in InterPigeon's Intercom window, so you only hear InterPigeon's alerts. Turn them back on in Settings › General › On screen.</li>
+<li><b>Opens at login</b> on new installs, so alerts start as soon as you sign in to your Mac. Change it in Settings › General.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/ERCANYILDIZ1/InterPigeon-releases/main/InterPigeon-1.0.17.dmg" length="2922443" type="application/octet-stream" sparkle:edSignature="tFaGK5Ir63UnIkRM7D4NiYlgJ43ZyF/txPOFilWMDvVC0dATe5hKmooKhRfIrWllZo0CjV1jpoRi5mvwiMwlDg=="/>
+        </item>
+        <item>
             <title>1.0.16</title>
             <pubDate>Wed, 02 Dec 2026 13:12:04 +0000</pubDate>
             <sparkle:version>1.0.16</sparkle:version>
