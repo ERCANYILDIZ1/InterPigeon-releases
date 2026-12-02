@@ -3,6 +3,21 @@
     <channel>
         <title>InterPigeon</title>
         <item>
+            <title>1.0.18</title>
+            <pubDate>Wed, 02 Dec 2026 13:50:16 +0000</pubDate>
+            <sparkle:version>1.0.18</sparkle:version>
+            <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>InterPigeon 1.0.18</h2>
+<ul>
+<li><b>Updates that don't interrupt you.</b> New versions download quietly and install outside your working hours (or overnight), never while a new case is waiting. Choose how in Settings › General › Updates.</li>
+<li><b>Keep alerts on until the end of the day.</b> Working late or covering a shift? Use <b>Keep Alerts On Until End of Day</b> in Mute Alerts to ignore your working hours until midnight.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/ERCANYILDIZ1/InterPigeon-releases/main/InterPigeon-1.0.18.dmg" length="2922280" type="application/octet-stream" sparkle:edSignature="RLEB5G7ci97Myo3Hyw/gJrVoYv28rj84rJHvhiLNsfN5hOFzMq6OcqA7bJzE3N1JbiZgOVgL8xdFBAPtOK95Dg=="/>
+        </item>
+        <item>
             <title>1.0.17</title>
             <pubDate>Wed, 02 Dec 2026 13:16:32 +0000</pubDate>
             <sparkle:version>1.0.17</sparkle:version>
